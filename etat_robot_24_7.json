@@ -1,9 +1,9 @@
 {
   "version": 1,
   "debut": "2026-11-08 12:13:33 UTC",
-  "last_bar": 1796400000,
-  "last_model_time": 1796401654.147939,
-  "modele_validation": "precision 51.8%, reference majoritaire 51.4% (historique court)",
+  "last_bar": 1796425200,
+  "last_model_time": 1796426947.2699652,
+  "modele_validation": "precision 50.5%, reference majoritaire 52.4% (historique court)",
   "erreurs": 0,
   "portefeuilles": {
     "ia": {
@@ -46,7 +46,7 @@
       "achats": 1,
       "ventes": 0,
       "pic": 500.0,
-      "perte_max": 9.309386816576124,
+      "perte_max": 11.707331154075723,
       "derniere_bougie_trajet": 1794138300,
       "bloque": false
     },
@@ -57,7 +57,7 @@
       "achats": 1,
       "ventes": 0,
       "pic": 500.0,
-      "perte_max": 31.031289388587048,
+      "perte_max": 39.02443718025239,
       "derniere_bougie_trajet": 1794138300,
       "bloque": false
     }
