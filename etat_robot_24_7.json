@@ -1,9 +1,9 @@
 {
   "version": 1,
   "debut": "2026-11-08 12:13:33 UTC",
-  "last_bar": 1797010200,
-  "last_model_time": 1797011948.9081533,
-  "modele_validation": "precision 50.3%, reference majoritaire 53.7% (historique court)",
+  "last_bar": 1797066000,
+  "last_model_time": 1797067446.0329154,
+  "modele_validation": "precision 49.1%, reference majoritaire 53.0% (historique court)",
   "erreurs": 0,
   "portefeuilles": {
     "ia": {
@@ -18,14 +18,14 @@
       "bloque": false
     },
     "tendance": {
-      "euros": 487.97524458061355,
-      "bitcoin": 0.0,
-      "frais_cumules": 2.923387470031165,
-      "achats": 10,
+      "euros": 341.5826712064295,
+      "bitcoin": 0.003310491439234575,
+      "frais_cumules": 3.0697800434053493,
+      "achats": 11,
       "ventes": 10,
       "pic": 502.1515451553978,
       "perte_max": 4.745939271810586,
-      "derniere_bougie_trajet": 1796889600,
+      "derniere_bougie_trajet": 1797066000,
       "bloque": false
     },
     "cassure": {
