@@ -1,9 +1,9 @@
 {
   "version": 1,
   "debut": "2026-11-08 12:13:33 UTC",
-  "last_bar": 1797684300,
-  "last_model_time": 1797685589.4977582,
-  "modele_validation": "precision 48.6%, reference majoritaire 50.7% (historique court)",
+  "last_bar": 1797700500,
+  "last_model_time": 1797701735.8817112,
+  "modele_validation": "precision 51.1%, reference majoritaire 51.0% (historique court)",
   "erreurs": 0,
   "portefeuilles": {
     "ia": {
@@ -18,25 +18,25 @@
       "bloque": false
     },
     "tendance": {
-      "euros": 343.82271135545,
-      "bitcoin": 0.0034292270436741728,
-      "frais_cumules": 3.6599705835552556,
+      "euros": 493.55452072252336,
+      "bitcoin": 0.0,
+      "frais_cumules": 3.809852274613387,
       "achats": 13,
-      "ventes": 12,
+      "ventes": 13,
       "pic": 502.1515451553978,
       "perte_max": 4.745939271810586,
-      "derniere_bougie_trajet": 1797618600,
+      "derniere_bougie_trajet": 1797700500,
       "bloque": false
     },
     "cassure": {
-      "euros": 350.0,
-      "bitcoin": 0.003404475024634904,
-      "frais_cumules": 0.15,
+      "euros": 498.65105135687554,
+      "bitcoin": 0.0,
+      "frais_cumules": 0.2987998512080836,
       "achats": 1,
-      "ventes": 0,
+      "ventes": 1,
       "pic": 500.5023482666826,
-      "perte_max": 0.08989506746627285,
-      "derniere_bougie_trajet": 1797642900,
+      "perte_max": 0.369887757014203,
+      "derniere_bougie_trajet": 1797700500,
       "bloque": false
     },
     "conservation_30": {
