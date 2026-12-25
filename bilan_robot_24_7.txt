@@ -1,18 +1,18 @@
 ROBOT BTC/EUR - SIMULATION 24 H / 24
 AUCUN ORDRE REEL
 Debut: 2026-11-08 12:13:33 UTC
-Derniere mise a jour: 2026-12-25 02:39:03 UTC
-Dernier prix: 46,313.00 EUR
+Derniere mise a jour: 2026-12-25 09:34:19 UTC
+Dernier prix: 46,821.60 EUR
 Capital initial : 500 EUR FICTIFS PAR STRATEGIE
 Frais: 0.10% / cote ; glissement: 0.05% / cote
 Evaluation sur prix de liquidation (frais de sortie inclus).
-IA : precision 48.9%, reference majoritaire 50.6% (historique court)
+IA : precision 51.6%, reference majoritaire 50.9% (historique court)
 
 ia                   499.08 EUR  P/L    -0.92 EUR  achats   1 ventes   1  frais   0.30  drawdown  0.18% 
-tendance             488.18 EUR  P/L   -11.82 EUR  achats  17 ventes  16  frais   4.84  drawdown  4.75% 
+tendance             489.79 EUR  P/L   -10.21 EUR  achats  17 ventes  16  frais   4.84  drawdown  4.75% 
 cassure              498.65 EUR  P/L    -1.35 EUR  achats   1 ventes   1  frais   0.30  drawdown  0.37% 
-conservation_30      451.68 EUR  P/L   -48.32 EUR  achats   1 ventes   0  frais   0.15  drawdown 12.92% 
-conservation_100     338.95 EUR  P/L  -161.05 EUR  achats   1 ventes   0  frais   0.50  drawdown 43.06% 
+conservation_30      452.80 EUR  P/L   -47.20 EUR  achats   1 ventes   0  frais   0.15  drawdown 12.92% 
+conservation_100     342.67 EUR  P/L  -157.33 EUR  achats   1 ventes   0  frais   0.50  drawdown 43.06% 
 
 Le meilleur score affiche n'est PAS une preuve de rentabilite future.
 Ne pas choisir une methode sur une seule semaine ou quelques transactions.
