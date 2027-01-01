@@ -1,9 +1,9 @@
 {
   "version": 1,
   "debut": "2026-11-08 12:13:33 UTC",
-  "last_bar": 1798761600,
-  "last_model_time": 1798762850.2941127,
-  "modele_validation": "precision 48.6%, reference majoritaire 52.1% (historique court)",
+  "last_bar": 1798786800,
+  "last_model_time": 1798787989.265927,
+  "modele_validation": "precision 51.3%, reference majoritaire 52.2% (historique court)",
   "erreurs": 0,
   "portefeuilles": {
     "ia": {
